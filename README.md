@@ -46,7 +46,7 @@ beta = 1 : val_acc=0.907 | pgd=0.585 на 18 эпохе
 
 Каждая из моделей дообучалась на весах сохраненной на шаге 0 модели.
 
-![Learning curves](step 1/learning_curves.png)
+![Learning curves](step%201/learning_curves.png)
 
 ## Оценка
 
