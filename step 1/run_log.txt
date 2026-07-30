@@ -1,0 +1,75 @@
+[pgd] 1: train_loss=1.929 train_acc=0.345 | val_loss=0.574, val_acc=0.834 | pgd=0.492
+[pgd] 2: train_loss=1.169 train_acc=0.592 | val_loss=0.407, val_acc=0.894 | pgd=0.585
+[pgd] 3: train_loss=0.969 train_acc=0.656 | val_loss=0.366, val_acc=0.893 | pgd=0.602
+[pgd] 4: train_loss=0.819 train_acc=0.712 | val_loss=0.343, val_acc=0.900 | pgd=0.610
+[pgd] 5: train_loss=0.712 train_acc=0.749 | val_loss=0.286, val_acc=0.918 | pgd=0.623
+[pgd] 6: train_loss=0.606 train_acc=0.781 | val_loss=0.266, val_acc=0.916 | pgd=0.620
+[pgd] 7: train_loss=0.540 train_acc=0.805 | val_loss=0.269, val_acc=0.918 | pgd=0.607
+[pgd] 8: train_loss=0.485 train_acc=0.823 | val_loss=0.266, val_acc=0.915 | pgd=0.608
+[pgd] 9: train_loss=0.440 train_acc=0.839 | val_loss=0.268, val_acc=0.914 | pgd=0.580
+[pgd] 10: train_loss=0.399 train_acc=0.853 | val_loss=0.255, val_acc=0.915 | pgd=0.598
+
+
+[TRADES, beta=6 ] 1: train_loss=2.373 train_acc=0.340 | val_loss=1.632, val_acc=0.512 | pgd=0.201
+[TRADES, beta=6 ] 2: train_loss=1.712 train_acc=0.539 | val_loss=1.395, val_acc=0.584 | pgd=0.333
+[TRADES, beta=6 ] 3: train_loss=1.573 train_acc=0.606 | val_loss=1.280, val_acc=0.646 | pgd=0.387
+[TRADES, beta=6 ] 4: train_loss=1.485 train_acc=0.646 | val_loss=1.198, val_acc=0.676 | pgd=0.396
+[TRADES, beta=6 ] 5: train_loss=1.416 train_acc=0.679 | val_loss=1.119, val_acc=0.686 | pgd=0.424
+[TRADES, beta=6 ] 6: train_loss=1.350 train_acc=0.713 | val_loss=1.073, val_acc=0.713 | pgd=0.462
+[TRADES, beta=6 ] 7: train_loss=1.296 train_acc=0.738 | val_loss=0.990, val_acc=0.726 | pgd=0.463
+[TRADES, beta=6 ] 8: train_loss=1.246 train_acc=0.751 | val_loss=1.000, val_acc=0.730 | pgd=0.464
+[TRADES, beta=6 ] 9: train_loss=1.193 train_acc=0.781 | val_loss=0.991, val_acc=0.733 | pgd=0.485
+[TRADES, beta=6 ] 10: train_loss=1.158 train_acc=0.799 | val_loss=0.960, val_acc=0.736 | pgd=0.507
+[TRADES, beta=6 ] 11: train_loss=1.112 train_acc=0.809 | val_loss=0.917, val_acc=0.755 | pgd=0.517
+[TRADES, beta=6 ] 12: train_loss=1.079 train_acc=0.832 | val_loss=0.874, val_acc=0.764 | pgd=0.521
+[TRADES, beta=6 ] 13: train_loss=1.040 train_acc=0.841 | val_loss=0.911, val_acc=0.748 | pgd=0.512
+[TRADES, beta=6 ] 14: train_loss=1.010 train_acc=0.853 | val_loss=0.849, val_acc=0.776 | pgd=0.531
+[TRADES, beta=6 ] 15: train_loss=0.968 train_acc=0.875 | val_loss=0.837, val_acc=0.756 | pgd=0.506
+[TRADES, beta=6 ] 16: train_loss=0.938 train_acc=0.886 | val_loss=0.849, val_acc=0.749 | pgd=0.504
+[TRADES, beta=6 ] 17: train_loss=0.911 train_acc=0.896 | val_loss=0.785, val_acc=0.764 | pgd=0.514
+[TRADES, beta=6 ] 18: train_loss=0.879 train_acc=0.900 | val_loss=0.856, val_acc=0.753 | pgd=0.501
+[TRADES, beta=6 ] 19: train_loss=0.860 train_acc=0.913 | val_loss=0.823, val_acc=0.757 | pgd=0.508
+[TRADES, beta=6 ] 20: train_loss=0.831 train_acc=0.918 | val_loss=0.794, val_acc=0.767 | pgd=0.525
+
+
+[TRADES, beta=9 ] 1: train_loss=2.642 train_acc=0.207 | val_loss=1.956, val_acc=0.284 | pgd=0.127
+[TRADES, beta=9 ] 2: train_loss=1.982 train_acc=0.294 | val_loss=1.879, val_acc=0.289 | pgd=0.187
+[TRADES, beta=9 ] 3: train_loss=1.914 train_acc=0.351 | val_loss=1.807, val_acc=0.367 | pgd=0.223
+[TRADES, beta=9 ] 4: train_loss=1.845 train_acc=0.392 | val_loss=1.717, val_acc=0.430 | pgd=0.243
+[TRADES, beta=9 ] 5: train_loss=1.789 train_acc=0.436 | val_loss=1.648, val_acc=0.466 | pgd=0.280
+[TRADES, beta=9 ] 6: train_loss=1.751 train_acc=0.466 | val_loss=1.583, val_acc=0.489 | pgd=0.294
+[TRADES, beta=9 ] 7: train_loss=1.708 train_acc=0.497 | val_loss=1.514, val_acc=0.507 | pgd=0.310
+[TRADES, beta=9 ] 8: train_loss=1.668 train_acc=0.530 | val_loss=1.480, val_acc=0.526 | pgd=0.347
+[TRADES, beta=9 ] 9: train_loss=1.632 train_acc=0.547 | val_loss=1.453, val_acc=0.548 | pgd=0.346
+[TRADES, beta=9 ] 10: train_loss=1.602 train_acc=0.574 | val_loss=1.443, val_acc=0.542 | pgd=0.351
+[TRADES, beta=9 ] 11: train_loss=1.571 train_acc=0.588 | val_loss=1.358, val_acc=0.569 | pgd=0.368
+[TRADES, beta=9 ] 12: train_loss=1.545 train_acc=0.611 | val_loss=1.368, val_acc=0.600 | pgd=0.384
+[TRADES, beta=9 ] 13: train_loss=1.517 train_acc=0.629 | val_loss=1.306, val_acc=0.611 | pgd=0.382
+[TRADES, beta=9 ] 14: train_loss=1.497 train_acc=0.646 | val_loss=1.278, val_acc=0.627 | pgd=0.407
+[TRADES, beta=9 ] 15: train_loss=1.475 train_acc=0.651 | val_loss=1.273, val_acc=0.624 | pgd=0.422
+[TRADES, beta=9 ] 16: train_loss=1.450 train_acc=0.664 | val_loss=1.274, val_acc=0.607 | pgd=0.415
+[TRADES, beta=9 ] 17: train_loss=1.433 train_acc=0.681 | val_loss=1.249, val_acc=0.634 | pgd=0.425
+[TRADES, beta=9 ] 18: train_loss=1.413 train_acc=0.692 | val_loss=1.216, val_acc=0.627 | pgd=0.434
+[TRADES, beta=9 ] 19: train_loss=1.392 train_acc=0.704 | val_loss=1.236, val_acc=0.650 | pgd=0.439
+[TRADES, beta=9 ] 20: train_loss=1.369 train_acc=0.713 | val_loss=1.258, val_acc=0.623 | pgd=0.395
+
+
+[TRADES, beta=1 ] 1: train_loss=1.236 train_acc=0.922 | val_loss=0.476, val_acc=0.927 | pgd=0.199
+[TRADES, beta=1 ] 2: train_loss=0.770 train_acc=0.918 | val_loss=0.351, val_acc=0.927 | pgd=0.429
+[TRADES, beta=1 ] 3: train_loss=0.603 train_acc=0.930 | val_loss=0.286, val_acc=0.930 | pgd=0.510
+[TRADES, beta=1 ] 4: train_loss=0.511 train_acc=0.947 | val_loss=0.342, val_acc=0.909 | pgd=0.534
+[TRADES, beta=1 ] 5: train_loss=0.435 train_acc=0.961 | val_loss=0.240, val_acc=0.929 | pgd=0.505
+[TRADES, beta=1 ] 6: train_loss=0.373 train_acc=0.971 | val_loss=0.236, val_acc=0.934 | pgd=0.563
+[TRADES, beta=1 ] 7: train_loss=0.334 train_acc=0.980 | val_loss=0.241, val_acc=0.929 | pgd=0.540
+[TRADES, beta=1 ] 8: train_loss=0.298 train_acc=0.985 | val_loss=0.222, val_acc=0.939 | pgd=0.548
+[TRADES, beta=1 ] 9: train_loss=0.277 train_acc=0.989 | val_loss=0.236, val_acc=0.928 | pgd=0.580
+[TRADES, beta=1 ] 10: train_loss=0.253 train_acc=0.989 | val_loss=0.244, val_acc=0.920 | pgd=0.578
+[TRADES, beta=1 ] 11: train_loss=0.235 train_acc=0.992 | val_loss=0.257, val_acc=0.924 | pgd=0.560
+[TRADES, beta=1 ] 12: train_loss=0.202 train_acc=0.994 | val_loss=0.331, val_acc=0.906 | pgd=0.544
+[TRADES, beta=1 ] 13: train_loss=0.202 train_acc=0.994 | val_loss=0.242, val_acc=0.924 | pgd=0.573
+[TRADES, beta=1 ] 14: train_loss=0.203 train_acc=0.995 | val_loss=0.242, val_acc=0.919 | pgd=0.564
+[TRADES, beta=1 ] 15: train_loss=0.195 train_acc=0.996 | val_loss=0.259, val_acc=0.919 | pgd=0.561
+[TRADES, beta=1 ] 16: train_loss=0.184 train_acc=0.997 | val_loss=0.303, val_acc=0.903 | pgd=0.571
+[TRADES, beta=1 ] 17: train_loss=0.185 train_acc=0.995 | val_loss=0.267, val_acc=0.912 | pgd=0.579
+[TRADES, beta=1 ] 18: train_loss=0.164 train_acc=0.997 | val_loss=0.287, val_acc=0.907 | pgd=0.585
+[TRADES, beta=1 ] 19: train_loss=0.176 train_acc=0.997 | val_loss=0.322, val_acc=0.903 | pgd=0.566
